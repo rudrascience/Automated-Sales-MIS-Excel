@@ -49,12 +49,27 @@ The primary objectives of this project are:
 ```text
 Retail-Sales-Performance-Analysis/
 │
-├── Retail Sales.xlsx
+├── Excel/
+│   └── Retail Sales.xlsx
 │
-├── README.md
+├── SQL/
+│   ├── 01_Create_Database.sql
+│   ├── 02_Create_Staging_Table.sql
+│   ├── 03_Data_Quality_Checks.sql
+│   ├── 04_Data_Cleaning.sql
+│   ├── 05_KPI_Analysis.sql
+│   ├── 06_Country_Analysis.sql
+│   ├── 07_Monthly_Sales.sql
+│   └── 08_Product_Customer_Analysis.sql
 │
-└── Documentation/
-    └── Project_Analysis_Report.docx
+├── PowerBI/
+│   └── Retail_Sales_Dashboard.pbix
+│
+├── Documentation/
+│   ├── Project_Report.docx
+│   └── Dashboard_Screenshots/
+│
+└── README.md
 ```
 
 ---
