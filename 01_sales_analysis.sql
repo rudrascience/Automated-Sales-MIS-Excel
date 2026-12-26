@@ -5,7 +5,7 @@ SELECT *
 FROM retail_transactions
 LIMIT 5;
 
--- Sales Performance view
+-- Creating Sales Performance view
 
 CREATE OR REPLACE VIEW vw_sales AS
 SELECT
