@@ -1,19 +1,11 @@
-"""# EDA
-
+"""# EDA"""
 ## Overall business KPIs
-"""
 
-df = pd.read_parquet(
-    "data/processed/retail_cleaned.parquet"
-)
+df = pd.read_parquet("data/processed/retail_cleaned.parquet")
 
-sales = df[
-    (~df["IsCancellation"]) &
-    (df["UnitPrice"] > 0)
-]
+sales = df[(~df["IsCancellation"]) & (df["UnitPrice"] > 0)]
 
 total_revenue = sales["NetSales"].sum()
-
 total_orders = sales.loc[
     sales["Quantity"] > 0,
     "InvoiceNo"
@@ -21,10 +13,7 @@ total_orders = sales.loc[
 
 total_customers = sales["CustomerID"].nunique()
 
-total_units = sales.loc[
-    sales["Quantity"] > 0,
-    "Quantity"
-].sum()
+total_units = sales.loc[sales["Quantity"] > 0,"Quantity"].sum()
 
 average_order_value = (
     total_revenue / total_orders
@@ -65,9 +54,7 @@ plt.tight_layout()
 charts_dir = Path("reports/charts")
 charts_dir.mkdir(parents=True, exist_ok=True)
 
-plt.savefig(
-    charts_dir / "monthly_sales.png"
-)
+plt.savefig(charts_dir / "monthly_sales.png")
 
 plt.show()
 
