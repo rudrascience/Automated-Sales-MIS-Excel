@@ -17,7 +17,6 @@ SELECT
     "UnitPrice" AS unit_price,
     "CustomerID" AS customer_id,
     "Country" AS country,
-
     "GrossSales" AS gross_sales,
     "ReturnValue" AS return_value,
     "NetSales" AS net_sales
