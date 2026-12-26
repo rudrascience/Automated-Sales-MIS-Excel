@@ -1,7 +1,6 @@
-"""# Data Cleaning
+"""# Data Cleaning"""
 
 ## Changing column names
-"""
 
 df = retail.copy()
 
