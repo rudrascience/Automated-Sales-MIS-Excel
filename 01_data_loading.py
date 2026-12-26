@@ -13,7 +13,6 @@ file_path = Path("/content/online_retail_II.xlsx")
 
 try:
     retail_2009 = pd.read_excel(file_path,sheet_name="Year 2009-2010")
-
     retail_2010 = pd.read_excel(file_path,sheet_name="Year 2010-2011")
 
     # Combine the two sheets of Online Retail
