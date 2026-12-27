@@ -1,82 +1,111 @@
-# 📊 Retail Sales Performance Analysis | Excel Data Analytics Project
+# 📊 Automated Sales MIS & Retail Performance Analysis
 
-![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power Query](https://img.shields.io/badge/Power%20Query-Data%20Transformation-blue?style=for-the-badge)
-![Power Pivot](https://img.shields.io/badge/Power%20Pivot-Data%20Modeling-green?style=for-the-badge)
-![Data Analysis](https://img.shields.io/badge/Data-Analytics-orange?style=for-the-badge)
+**Transforming raw retail transaction data into actionable business insights using Microsoft Excel, SQL and Python.**
+
+[![Excel](https://img.shields.io/badge/Microsoft-Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)](https://www.microsoft.com/en-in/microsoft-365/excel)
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![SQL](https://img.shields.io/badge/SQL-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat&logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+---
 
 ## 📌 Project Overview
 
-The **Retail Sales Performance Analysis** project focuses on analyzing retail transaction data using Microsoft Excel, Power Query, Power Pivot and PivotTables to generate meaningful business insights.
+The **Automated Sales MIS & Retail Performance Analysis** project focuses on transforming retail transaction data into meaningful business intelligence through data cleaning, exploratory analysis, SQL querying, customer segmentation and Excel-based management reporting.
 
-The objective is to evaluate sales performance, identify customer purchasing patterns, analyze product performance, monitor cancellations and support data-driven business decisions.
+The project uses the UCI Online Retail II dataset to examine retail business performance across multiple dimensions, including sales revenue, products, customers, geographical markets and purchasing behaviour.
 
-This project demonstrates practical data analytics skills, including data organization, data cleaning, KPI development, business reporting and analytical problem-solving.
+The objective is to demonstrate how data analytics tools can help businesses move beyond raw transaction reporting and develop a structured, data-driven approach to sales performance monitoring and management decision-making.
+
+The project combines:
+
+- **Microsoft Excel:** Sales MIS reporting, KPI analysis and business reporting.
+- **SQL:** Structured querying, sales analysis and customer segmentation.
+- **Python:** Data exploration, analytical processing and visualization.
+- **Jupyter Notebook:** Interactive analysis and documentation of the analytical workflow.
 
 ---
 
 ## 🎯 Business Objectives
 
-The primary objectives of this project are:
+The analysis addresses several important business questions:
 
-- Analyze overall retail sales performance.
-- Identify top-performing products and customers.
-- Evaluate country-wise sales contributions.
-- Understand daily and monthly sales trends.
-- Analyze order cancellations.
-- Calculate key business performance indicators (KPIs).
-- Identify data-quality issues and reporting inconsistencies.
-- Generate actionable business recommendations.
+1. **Sales Performance:** How is the business performing in terms of revenue, order volume and sales trends?
+2. **Product Performance:** Which products generate the highest revenue and contribute most to overall sales?
+3. **Customer Analysis:** Who are the most valuable customers, and how frequently do they purchase?
+4. **Geographical Performance:** Which countries contribute the largest share of total revenue?
+5. **Customer Segmentation:** How can customers be classified based on their purchasing behaviour and monetary contribution?
+6. **Order Analysis:** What patterns can be identified in completed and cancelled transactions?
+7. **Business Intelligence:** How can historical transaction data be converted into meaningful KPIs and management reports?
+
+The ultimate goal is to support better business decisions through structured reporting and analytical insights.
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🛠️ Technology Stack
 
-| Tool | Purpose |
+| Technology | Application |
 |---|---|
-| Microsoft Excel | Data analysis and reporting |
-| Power Query | Data cleaning and transformation |
-| Power Pivot | Data modeling |
-| PivotTables | Sales and customer analysis |
-| Excel Formulas | KPI calculations and data validation |
-| Excel Charts | Data visualization |
-| VBA | Dashboard automation (where implemented) |
+| Microsoft Excel | MIS reporting, KPI calculations and business reporting |
+| Excel PivotTables | Aggregation and multidimensional analysis |
+| Excel Charts | Sales performance visualization |
+| SQL | Data querying and analytical reporting |
+| PostgreSQL-compatible SQL | Advanced analytical queries and views |
+| Python | Data processing and exploratory analysis |
+| Pandas | Data manipulation and transformation |
+| Jupyter Notebook | Interactive data analysis |
+| Matplotlib / Seaborn | Data visualization, where implemented |
 
 ---
 
 ## 📂 Repository Structure
 
+The repository is organized into Excel, SQL and Python-based analytical components.
+
 ```text
-Retail-Sales-Performance-Analysis/
+Automated-Sales-MIS-Excel/
 │
-├── Excel/
-│   └── Retail Sales.xlsx
+├── py files/
+│   └── Python analysis scripts
 │
-├── SQL/
-│   ├── 01_Create_Database.sql
-│   ├── 02_Create_Staging_Table.sql
-│   ├── 03_Data_Quality_Checks.sql
-│   ├── 04_Data_Cleaning.sql
-│   ├── 05_KPI_Analysis.sql
-│   ├── 06_Country_Analysis.sql
-│   ├── 07_Monthly_Sales.sql
-│   └── 08_Product_Customer_Analysis.sql
+├── 01_sales_analysis.sql
 │
-├── PowerBI/
-│   └── Retail_Sales_Dashboard.pbix
+├── 02_product_analysis.sql
 │
-├── Documentation/
-│   ├── Project_Report.docx
-│   └── Dashboard_Screenshots/
+├── 03_customer_analysis.sql
+│
+├── 04_advanced_analysis.sql
+│
+├── 05_rfm_segmentation.sql
+│
+├── Retail Sales.xlsx
+│
+├── uci_sales.ipynb
+│
+├── LICENSE
 │
 └── README.md
 ```
+
+### File Descriptions
+
+| File | Description |
+|---|---|
+| `Retail Sales.xlsx` | Excel-based retail sales analysis and MIS reporting workbook. |
+| `uci_sales.ipynb` | Jupyter Notebook containing Python-based retail sales analysis. |
+| `01_sales_analysis.sql` | Sales performance analysis, revenue calculations and monthly sales reporting. |
+| `02_product_analysis.sql` | Product performance analysis and country-wise revenue analysis. |
+| `03_customer_analysis.sql` | Customer purchasing behaviour and customer-level spending analysis. |
+| `04_advanced_analysis.sql` | Advanced SQL-based business analysis. |
+| `05_rfm_segmentation.sql` | Customer segmentation using Recency, Frequency and Monetary metrics. |
+| `py files/` | Additional Python scripts supporting the analytical workflow. |
 
 ---
 
 ## 📊 Dataset Information
 
-**Dataset:** UCI Online Retail II
+**Dataset:** Online Retail II
 
 **Source:** UCI Machine Learning Repository
 
@@ -84,208 +113,297 @@ Retail-Sales-Performance-Analysis/
 
 **Analysis Period:** December 2009 – December 2011
 
-The dataset contains historical retail transaction information used to analyze sales, customers, products and order activity.
+The dataset contains historical transactional records from a UK-based online retail business.
 
-### Key Data Attributes
+It provides transaction-level information that can be used to evaluate sales performance, product demand, customer purchasing behaviour and geographical revenue distribution.
 
-- Invoice Number
-- Stock Code
-- Product Description
-- Quantity
-- Invoice Date
-- Unit Price
-- Customer ID
-- Country
+### Key Dataset Attributes
 
----
-
-## 📁 Workbook Structure
-
-The Excel workbook contains the following worksheets:
-
-| Worksheet | Description |
+| Column | Description |
 |---|---|
-| Control | Project information and workflow tracking |
-| Product_Master | Product-level master data |
-| Customer_Master | Customer-level master data |
-| Pivot_Analysis | Business analysis using PivotTables |
-| Dashboard | Dashboard presentation |
+| InvoiceNo | Unique invoice or transaction identifier |
+| StockCode | Unique product identifier |
+| Description | Product description |
+| Quantity | Number of units purchased |
+| InvoiceDate | Transaction date and time |
+| UnitPrice | Price per unit |
+| CustomerID | Unique customer identifier |
+| Country | Customer's geographical location |
+
+### Important Data Considerations
+
+The dataset contains real-world data-quality challenges, including:
+
+- Missing customer identifiers.
+- Missing product descriptions.
+- Negative quantities representing returns or cancellations.
+- Inconsistent transaction records.
+- Potential duplicate transactions.
+- Missing or inconsistent geographical information.
+
+These issues make the dataset suitable for demonstrating practical data-cleaning and analytical techniques.
 
 ---
 
-## 📈 Key Performance Indicators (KPIs)
+## 📈 Analytical Framework
 
-The following KPIs were identified from the workbook:
+The project approaches retail analytics through five major analytical areas.
 
-| KPI | Value |
-|---|---:|
-| Total Sales | 20,972,594.57 |
-| Completed Orders | 41,943 |
-| Identified Customers | 5,879 (reported KPI) |
-| Units Sold | 11,420,305 |
-| Average Order Value | 500.03 |
-| Cancelled Orders | 8,292 |
-| Cancellation Rate | 16.51% |
+### 1. Sales Performance Analysis
 
-*Note: These are the figures reported in the submitted workbook. The source transaction-level data was not included as a visible worksheet, so independent row-level reconciliation remains a limitation.*
+**Objective:** Understand overall business performance and identify revenue trends.
+
+Key analytical areas:
+
+- Total gross sales.
+- Total net sales.
+- Monthly revenue trends.
+- Order volume.
+- Average order value.
+- Sales growth patterns.
+- Returns and cancellation analysis.
+
+**Business Value:**
+
+Helps management understand overall revenue performance, monitor business growth and identify periods of high or declining sales activity.
+
+### 2. Product Performance Analysis
+
+**Objective:** Identify products driving the highest revenue and sales volume.
+
+Key analytical areas:
+
+- Top 10 products by revenue.
+- Product-wise sales contribution.
+- Quantity sold by product.
+- Product demand patterns.
+- Revenue concentration across products.
+
+**Business Value:**
+
+Supports inventory planning, product portfolio management and identification of high-performing products.
+
+### 3. Customer Analysis
+
+**Objective:** Understand customer purchasing behaviour and identify valuable customers.
+
+Key analytical areas:
+
+- Customer-wise revenue contribution.
+- Number of orders per customer.
+- Total customer spending.
+- Average purchase value.
+- Last purchase date.
+- Customer purchase frequency.
+
+**Business Value:**
+
+Helps identify high-value customers, understand purchasing patterns and develop customer retention strategies.
+
+### 4. Geographical Sales Analysis
+
+**Objective:** Evaluate sales performance across different geographical markets.
+
+Key analytical areas:
+
+- Country-wise revenue.
+- Country-wise order volume.
+- Customer distribution.
+- Geographical sales contribution.
+- Revenue concentration.
+
+**Business Value:**
+
+Helps management identify key markets, evaluate geographical dependencies and explore opportunities for expansion.
+
+### 5. RFM Customer Segmentation
+
+**Objective:** Segment customers based on their purchasing behaviour.
+
+RFM stands for:
+
+| Metric | Definition | Business Interpretation |
+|---|---|---|
+| Recency | Time since the customer's last purchase | How recently did the customer purchase? |
+| Frequency | Number of purchases made | How frequently does the customer purchase? |
+| Monetary | Total amount spent by the customer | How much revenue does the customer generate? |
+
+RFM analysis provides a structured approach to understanding customer value and purchasing engagement.
+
+Potential customer segments include:
+
+- Champions
+- Loyal Customers
+- Potential Loyalists
+- Recent Customers
+- At-Risk Customers
+- Hibernating Customers
+
+**Business Value:**
+
+Supports targeted marketing, customer retention, personalized promotions and customer lifetime value improvement initiatives.
+
+---
+
+## 🧮 Key Business Performance Indicators
+
+The project focuses on developing and monitoring important retail business KPIs.
+
+| KPI | Business Purpose |
+|---|---|
+| Total Sales | Measures overall revenue generated |
+| Gross Revenue | Measures sales before returns |
+| Net Revenue | Measures revenue after applicable returns |
+| Total Orders | Measures transaction volume |
+| Total Customers | Measures identified customer base |
+| Units Sold | Measures product sales volume |
+| Average Order Value | Measures average revenue per order |
+| Cancellation Rate | Measures the proportion of cancelled orders |
+| Customer Purchase Frequency | Measures repeat purchasing behaviour |
+| Revenue Contribution % | Measures the contribution of individual products or markets |
+
+These KPIs provide management with a consolidated view of business performance.
+
+**Note:** KPI definitions and calculation logic should remain consistent across Excel, SQL and Python to ensure reporting accuracy.
 
 ---
 
 ## 🔍 Key Business Insights
 
-### 1. Country-wise Sales Analysis
+The existing workbook analysis highlights several opportunities for business improvement.
 
-The United Kingdom contributes approximately 70.2% of total sales.
+### 1. Geographical Revenue Concentration
 
-**Business Recommendation:**
-- Strengthen the existing UK market.
-- Explore opportunities in other geographical markets.
-- Evaluate country-wise profitability and shipping costs.
-
-### 2. Product Performance Analysis
-
-The Regency Cake Stand 3 Tier is the highest-revenue identifiable product in the workbook.
+The United Kingdom contributes approximately 70.2% of reported total sales.
 
 **Business Recommendation:**
+
+- Strengthen the existing UK customer base.
+- Evaluate opportunities in other geographical markets.
+- Monitor revenue concentration risks.
+- Assess profitability alongside revenue contribution.
+
+### 2. Product Performance
+
+The Regency Cake Stand 3 Tier is identified as the highest-revenue identifiable product in the workbook.
+
+**Business Recommendation:**
+
 - Monitor product demand.
 - Maintain appropriate inventory levels.
-- Evaluate product profitability before making inventory decisions.
+- Evaluate product profitability.
+- Identify opportunities to expand high-performing product categories.
 
-### 3. Customer Analysis
+### 3. Customer Identification
 
-Approximately 3.23 million in sales are associated with missing Customer IDs.
+Approximately 3.23 million in reported sales are associated with missing Customer IDs.
 
-This represents approximately 15.4% of total reported sales.
+This represents approximately 15.4% of reported total sales.
 
 **Business Recommendation:**
-- Investigate missing customer identification.
-- Maintain an Unknown Customer category.
+
+- Improve customer identification processes.
+- Investigate transactions with missing Customer IDs.
+- Maintain an Unknown Customer classification.
 - Improve customer data collection and validation.
 
-### 4. Monthly Sales Analysis
+### 4. Monthly Sales Performance
 
-November 2011 recorded the highest monthly sales, approximately 1.51 million.
-
-**Business Recommendation:**
-- Investigate seasonal purchasing patterns.
-- Monitor monthly sales performance.
-- Improve inventory planning during high-demand periods.
-
-### 5. Cancellation Analysis
-
-The reported cancellation rate is 16.51%.
+November 2011 recorded the highest monthly sales, at approximately 1.51 million.
 
 **Business Recommendation:**
+
+- Investigate seasonal purchasing behaviour.
+- Prepare inventory for high-demand periods.
+- Monitor monthly revenue performance.
+- Develop seasonality-based sales strategies.
+
+### 5. Order Cancellation Analysis
+
+The workbook reports a cancellation rate of approximately 16.51%.
+
+**Business Recommendation:**
+
 - Investigate cancellation patterns.
 - Identify frequently cancelled products.
-- Improve order management processes.
+- Examine potential operational issues.
+- Improve order processing and fulfilment procedures.
+
+**Important:** These figures are reported workbook-level findings. They should be independently reconciled against the underlying transaction data before being treated as validated business results.
 
 ---
 
-## 🧹 Data Quality Improvements
+## 🧹 Data Quality & Transformation
 
-The workbook review identified several areas requiring improvement:
+Data quality is an essential component of reliable management reporting.
 
-| Data Quality Issue | Finding | Proposed Solution |
+The project identifies several areas requiring attention.
+
+| Data Quality Issue | Business Impact | Recommended Action |
 |---|---|---|
-| Missing Product Descriptions | 483 records | Investigate missing descriptions using product master data |
-| Missing Customer IDs | Approximately 3.23 million in associated sales | Classify as Unknown Customer |
-| Missing Country | Blank country category | Investigate missing geographical information |
-| Monthly Reporting | Daily dates displayed under monthly analysis | Aggregate transactions by calendar month |
-| Dashboard | No visible populated dashboard in submitted workbook | Develop KPI cards and interactive visualizations |
+| Missing Customer IDs | Incomplete customer-level reporting | Classify unidentified customers separately |
+| Missing Product Descriptions | Inaccurate product reporting | Investigate using product master data |
+| Negative Quantities | Incorrect sales aggregation if untreated | Separate returns and cancellations |
+| Missing Country Information | Incomplete geographical reporting | Investigate missing location records |
+| Inconsistent Date Aggregation | Incorrect monthly reporting | Standardize calendar-month aggregation |
+| Duplicate Transactions | Potential revenue overstatement | Investigate transaction uniqueness |
 
-These checks are intended to improve reporting accuracy, consistency and reliability.
+A reliable sales MIS should distinguish between gross sales, returns, cancellations and net sales.
 
----
-
-## 📊 Dashboard Development
-
-The proposed management dashboard includes:
-
-**KPI Cards**
-- Total Sales
-- Total Orders
-- Total Customers
-- Units Sold
-- Average Order Value
-- Cancellation Rate
-
-**Visualizations**
-- Monthly Sales Trend
-- Country-wise Sales Performance
-- Top 10 Products by Revenue
-- Customer Performance
-- Cancellation Analysis
-
-**Interactive Features**
-- Country filters
-- Date filters
-- Product filters
-- PivotTable slicers
-
-*Dashboard components should be marked as completed only after they have been implemented and tested in the workbook.*
+This prevents misleading business conclusions and improves the reliability of management reports.
 
 ---
 
-## 💡 Business Recommendations
+## 💻 SQL Analysis
 
-Based on the analysis, the following recommendations are proposed:
+The repository includes five SQL scripts organized around different business analytical requirements.
 
-1. Improve customer identification to reduce unassigned customer transactions.
-2. Maintain accurate product descriptions and master data.
-3. Monitor country-wise sales concentration.
-4. Investigate seasonal sales patterns for better inventory planning.
-5. Analyze cancellation trends to improve order management.
-6. Establish recurring MIS reporting with clearly defined KPIs.
-7. Implement data-quality checks before publishing management reports.
+| SQL Script | Analytical Focus |
+|---|---|
+| `01_sales_analysis.sql` | Sales performance, sales views and monthly revenue |
+| `02_product_analysis.sql` | Top-performing products and country-wise revenue |
+| `03_customer_analysis.sql` | Customer purchase behaviour and spending |
+| `04_advanced_analysis.sql` | Advanced business and analytical queries |
+| `05_rfm_segmentation.sql` | Customer segmentation using RFM methodology |
 
----
+### SQL Techniques Demonstrated
 
-## 📚 Skills Demonstrated
+- SELECT statements and filtering.
+- Aggregate functions.
+- GROUP BY and ORDER BY.
+- Common Table Expressions (CTEs), where implemented.
+- SQL Views.
+- Date-based aggregations.
+- Conditional filtering.
+- Window functions, where implemented.
+- Customer segmentation.
 
-This project demonstrates practical knowledge of:
-
-- Microsoft Excel
-- Data Cleaning and Data Preparation
-- Power Query
-- Power Pivot
-- PivotTables and PivotCharts
-- KPI Development
-- Sales Performance Analysis
-- Customer Analysis
-- Product Performance Analysis
-- Data Quality Management
-- Business Reporting
-- Analytical Problem Solving
+The SQL scripts use PostgreSQL-compatible syntax, including functions such as `DATE_TRUNC()` and aggregate `FILTER` clauses.
 
 ---
 
-## 🚀 Future Enhancements
+## 🐍 Python Analysis
 
-The following enhancements can extend this project:
+The repository also includes Python-based analysis through a Jupyter Notebook and supporting Python scripts.
 
-- Develop a fully interactive Excel dashboard.
-- Automate recurring MIS reports using VBA.
-- Implement a complete Power Query transformation workflow.
-- Perform transaction-level data validation.
-- Develop customer segmentation analysis.
-- Integrate SQL for database querying.
-- Build an interactive Power BI dashboard.
+The Python component provides an environment for exploring transaction data, performing analytical transformations and extracting meaningful patterns.
 
----
+Key analytical areas include:
 
-## 👨‍💻 Author
+- Data loading and exploration.
+- Data-quality assessment.
+- Data cleaning and preparation.
+- Sales trend analysis.
+- Product-level analysis.
+- Customer-level analysis.
+- Data visualization.
 
-**Aspiring Data Analyst**
-
-Interested in transforming raw business data into meaningful insights through data analytics, visualization and business intelligence.
-
-**Core Interests:** Data Analysis | Microsoft Excel | Power Query | SQL | Power BI | Business Intelligence
+Python provides an additional analytical layer that complements the Excel and SQL workflows.
 
 ---
 
-## ⭐ Project Objective
+## 📊 Excel-Based MIS Reporting
 
-The objective of this project is to demonstrate how Excel-based data analytics can transform retail transaction data into actionable business insights and support informed management decisions.
+The Excel workbook serves as the management reporting component of the project.
 
-If you find this project useful, feel free to explore the repository and share your feedback!
+It focuses on presenting retail performance through structured worksheets, analytical summaries
