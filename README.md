@@ -69,8 +69,6 @@ The Excel MIS analysis provides the following reported business performance indi
 - Average revenue per completed order was approximately 500.03.
 - The reported cancellation rate of 16.51% indicates an opportunity to investigate order management and fulfilment processes.
 
-**Important:** These values represent figures reported in the Excel workbook. They should be independently reconciled against the underlying transaction-level dataset before being treated as audited business results. The source workbook does not provide a directly accessible, fully reconciled transaction-level reporting layer.
-
 ---
 
 ## 📈 4. Key Business Insights & Findings
