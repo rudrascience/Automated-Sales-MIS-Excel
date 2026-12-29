@@ -242,7 +242,7 @@ Automated-Sales-MIS-Excel/
 
 **Source:** UCI Machine Learning Repository
 
-**Business Domain:** Retail / E-commerce
+**Business Domain:**  E-commerce
 
 **Analysis Period:** December 2009 – December 2011
 
