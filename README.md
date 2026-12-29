@@ -566,8 +566,7 @@ Open:
 uci_retail_sales.pbix
 ```
 
-Use Power BI Desktop to explore the available reporting components.
-
+(Use Power BI Desktop to explore the available reporting components)
 ---
 
 ## 📈 15. Future Enhancements
@@ -631,11 +630,11 @@ This project demonstrates practical experience in:
 
 ## 👨‍💻 17. Author
 
-**Rudra Science**
+**Rudrajit Das**
 
 Aspiring Data Analyst passionate about transforming raw business data into meaningful insights through data analytics, business intelligence and visualization.
 
-**Core Skills:** Microsoft Excel | SQL | Python | Power BI | Data Analytics | Business Intelligence
+**Core Skills used:** Microsoft Excel | SQL | Python | Power BI | Data Analytics | Business Intelligence
 
 ---
 
@@ -645,6 +644,6 @@ The ultimate objective of this project is to demonstrate how retail transaction 
 
 By combining Excel, SQL, Python and Power BI, this project showcases an end-to-end analytical approach to understanding sales performance, identifying business opportunities and supporting data-driven management decisions.
 
-If you find this project useful, feel free to explore the repository and share your feedback!
+If you find this project useful, please give a star!
 
 ---
